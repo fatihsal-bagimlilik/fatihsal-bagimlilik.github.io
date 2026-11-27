@@ -1,11 +1,9 @@
-# fatihsal.github.io
+# fatihsal-bagimlilik.github.io
 
-Dr. Fatih Şal'ın kişisel akademik web sitesi.
+Dr. Fatih Şal'ın kişisel akademik web sitesi — https://fatihsal-bagimlilik.github.io
 
-## Yayına alma (GitHub Pages)
-1. GitHub'da **`KULLANICIADI.github.io`** adında yeni, herkese açık bir repo oluşturun.
-2. `index.html` ve `cv.pdf` dosyalarını repoya yükleyin (Add file → Upload files → Commit).
-3. Settings → Pages → Source: *Deploy from a branch*, Branch: `main` / `(root)` → Save.
-4. 1–2 dakika sonra site `https://KULLANICIADI.github.io` adresinde açılır.
+- `index.html` — Türkçe sayfa
+- `en/index.html` — İngilizce sayfa
+- `cv.pdf`, `profil.jpg` — özgeçmiş ve fotoğraf
 
-İçeriği güncellemek için `index.html` dosyasını GitHub üzerinde düzenleyip kaydetmeniz yeterlidir.
+Bir yazıyı değiştirmek için ilgili `index.html` dosyasını GitHub'da açıp kalem simgesiyle düzenleyin; değişiklik birkaç dakika içinde sitede görünür.
