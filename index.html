@@ -48,8 +48,8 @@
   .lede{font-size:clamp(17px,2.1vw,19px); color:var(--muted); max-width:700px; margin:0 0 16px}
   .lede + .cta{margin-top:28px}
   .lede strong{color:var(--ink); font-weight:500}
-  .cta{display:flex; flex-wrap:wrap; gap:12px}
-  .btn{display:inline-flex; align-items:center; gap:8px; padding:11px 18px; border-radius:999px; font-size:15px; font-weight:500; text-decoration:none; border:1px solid var(--line); color:var(--ink); background:var(--paper)}
+  .cta{display:flex; flex-wrap:wrap; gap:8px}
+  .btn{display:inline-flex; align-items:center; gap:7px; padding:10px 15px; border-radius:999px; font-size:15px; font-weight:500; text-decoration:none; border:1px solid var(--line); color:var(--ink); background:var(--paper)}
   .btn.primary{background:var(--accent); border-color:var(--accent); color:var(--paper)}
   .btn:hover{border-color:var(--accent); color:var(--accent)}
   .btn.primary:hover{background:var(--warm); border-color:var(--warm); color:var(--paper)}
@@ -58,6 +58,7 @@
   .portrait::before{content:""; position:absolute; inset:18px -18px -18px 18px; border-radius:18px; background:var(--accent-soft)}
   .portrait img{position:relative; display:block; width:100%; height:auto; border-radius:18px; box-shadow:0 12px 32px rgba(0,0,0,.12)}
   @media (max-width:860px){ .hero-grid{grid-template-columns:1fr; gap:36px} .portrait{order:-1; width:200px} }
+  .profiles{font-size:14px; color:var(--muted); margin:16px 0 0}
   .facts{display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:14px; overflow:hidden; margin-top:56px}
   .facts div{background:var(--paper); padding:20px 22px}
   .facts b{display:block; font-family:var(--serif); font-size:22px; font-weight:600}
@@ -161,9 +162,9 @@
       <a class="btn primary" href="mailto:fatifizme@gmail.com">E-posta gönder</a>
       <a class="btn" href="cv.pdf">Özgeçmiş (PDF)</a>
       <a class="btn" href="https://orcid.org/0000-0001-6132-7582" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 256 256" aria-hidden="true"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><path fill="#fff" d="M86 186H70V79h16zm22-107h43c41 0 59 29 59 54 0 27-21 54-59 54h-43zm16 93h26c37 0 45-28 45-39 0-18-11-39-45-39h-26zM88 56a10 10 0 1 1-20 0 10 10 0 0 1 20 0"/></svg> ORCID</a>
-      <a class="btn" href="https://dergipark.org.tr/tr/pub/@fatih_sal" target="_blank" rel="noopener">DergiPark ↗</a>
-      <a class="btn" href="https://bidbservis.odu.edu.tr/vys/APersonel.aspx?P=Deneyim&amp;W=fatihsal" target="_blank" rel="noopener">Üniversite profili ↗</a>
+      <a class="btn" href="https://www.researchgate.net/profile/Fatih-Sal" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5" fill="#00CCBB"/><text x="12" y="16.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="700" fill="#fff">RG</text></svg> ResearchGate</a>
     </div>
+    <p class="profiles">Diğer profiller: <a href="https://dergipark.org.tr/tr/pub/@fatih_sal" target="_blank" rel="noopener">DergiPark ↗</a> · <a href="https://akaturk.com/akademisyenler/kisi/540757?lang=tr" target="_blank" rel="noopener">Akatürk ↗</a> · <a href="https://bidbservis.odu.edu.tr/vys/APersonel.aspx?P=Deneyim&amp;W=fatihsal" target="_blank" rel="noopener">Üniversite profili ↗</a> · <a href="https://www.instagram.com/p/DQtoZK-DHTe/" target="_blank" rel="noopener">Instagram ↗</a></p>
     </div>
     <figure class="portrait"><img src="profil.jpg" alt="Dr. Fatih Şal" width="640" height="800"></figure>
    </div>
@@ -206,7 +207,7 @@
         <div class="when">2017 – 2021</div>
         <h3>Doktora, Sinir Bilimi, Psikoloji ve Davranış</h3>
         <div class="where">University of Leicester, İngiltere</div>
-        <div class="thesis"><em>Tez</em>Nikotine Bağlı Kronik Tolerans Gelişimi ve Yoksunluk Belirtilerinin Planaria Modeli ile İncelenmesi<br><em>Danışmanlar: Dr. Jose Prados &amp; Dr. Gonzalo Urcelay · <a href="https://figshare.le.ac.uk/articles/thesis/Nicotine_chronic_tolerance_development_and_withdrawal_in_Planaria/16810171" target="_blank" rel="noopener">Tezi oku ↗</a></em></div>
+        <div class="thesis"><em>Tez</em>Nikotine Bağlı Kronik Tolerans Gelişimi ve Yoksunluk Belirtilerinin Planaria Modeli ile İncelenmesi<br><em>Danışmanlar: Dr. Jose Prados &amp; Dr. Gonzalo Urcelay · <a href="https://figshare.le.ac.uk/articles/thesis/Nicotine_chronic_tolerance_development_and_withdrawal_in_Planaria/16810171?file=31084582" target="_blank" rel="noopener">Tezi oku ↗</a></em></div>
       </li>
       <li>
         <div class="when">2015 – 2016</div>
@@ -337,6 +338,11 @@
         <p>Gazi İlkokulu/Ortaokulu Veli Akademisi · Perşembe Halk Eğitimi Merkezi. Aile içi iletişim, çocukların duygularını sağlıklı ifade etmesi ve ebeveynin rehberlik rolü.</p></div>
       </div>
 
+      <div class="talk">
+        <div class="d">Instagram</div>
+        <div><h3>Eğitim ve seminerlerden kareler</h3>
+        <p>Okullarda ve toplumda verdiğim eğitimlerden fotoğraflar ve notlar. <a href="https://www.instagram.com/p/DQtoZK-DHTe/" target="_blank" rel="noopener">Paylaşımı görüntüle ↗</a></p></div>
+      </div>
       <div class="awards" style="margin-top:28px">
         <div class="card"><div class="ic">Burs · 2012</div><p><b style="color:var(--ink)">MEB YLSY akademisyen yetiştirme bursu</b><br>Millî Eğitim Bakanlığı yurt dışı lisansüstü eğitim programı.</p></div>
         <div class="card"><div class="ic">Editörlük</div><p><b style="color:var(--ink)">Alan editörü</b><br>Ordu Üniversitesi Sosyal Bilimler Araştırmaları Dergisi (ODÜSOBİAD)</p></div>
@@ -354,7 +360,7 @@
         <h2>İletişim</h2>
         <p>Ordu Üniversitesi, Cumhuriyet Yerleşkesi, Cumhuriyet Mah., Merkez / Ordu</p>
       </div>
-      <div class="cta"><a class="btn" href="mailto:fatifizme@gmail.com">fatifizme@gmail.com</a><a class="btn" href="https://orcid.org/0000-0001-6132-7582" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 256 256" aria-hidden="true"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><path fill="#fff" d="M86 186H70V79h16zm22-107h43c41 0 59 29 59 54 0 27-21 54-59 54h-43zm16 93h26c37 0 45-28 45-39 0-18-11-39-45-39h-26zM88 56a10 10 0 1 1-20 0 10 10 0 0 1 20 0"/></svg> 0000-0001-6132-7582</a></div>
+      <div class="cta"><a class="btn" href="mailto:fatifizme@gmail.com">fatifizme@gmail.com</a><a class="btn" href="https://orcid.org/0000-0001-6132-7582" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 256 256" aria-hidden="true"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><path fill="#fff" d="M86 186H70V79h16zm22-107h43c41 0 59 29 59 54 0 27-21 54-59 54h-43zm16 93h26c37 0 45-28 45-39 0-18-11-39-45-39h-26zM88 56a10 10 0 1 1-20 0 10 10 0 0 1 20 0"/></svg> 0000-0001-6132-7582</a><a class="btn" href="https://www.researchgate.net/profile/Fatih-Sal" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5" fill="#00CCBB"/><text x="12" y="16.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="700" fill="#fff">RG</text></svg> ResearchGate</a></div>
     </div>
   </div>
 </section>
