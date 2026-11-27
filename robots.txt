@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fatihsal-bagimlilik.github.io/sitemap.xml
