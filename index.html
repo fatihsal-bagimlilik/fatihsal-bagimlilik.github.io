@@ -47,6 +47,11 @@
   .btn.primary{background:var(--accent); border-color:var(--accent); color:var(--paper)}
   .btn:hover{border-color:var(--accent); color:var(--accent)}
   .btn.primary:hover{background:var(--warm); border-color:var(--warm); color:var(--paper)}
+  .hero-grid{display:grid; grid-template-columns:minmax(0,1fr) 300px; gap:56px; align-items:center}
+  .portrait{margin:0; position:relative}
+  .portrait::before{content:""; position:absolute; inset:18px -18px -18px 18px; border-radius:18px; background:var(--accent-soft)}
+  .portrait img{position:relative; display:block; width:100%; height:auto; border-radius:18px; box-shadow:0 12px 32px rgba(0,0,0,.12)}
+  @media (max-width:860px){ .hero-grid{grid-template-columns:1fr; gap:36px} .portrait{order:-1; width:200px} }
   .facts{display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:14px; overflow:hidden; margin-top:56px}
   .facts div{background:var(--paper); padding:20px 22px}
   .facts b{display:block; font-family:var(--serif); font-size:22px; font-weight:600}
@@ -139,6 +144,8 @@
 
 <header class="hero">
   <div class="wrap">
+   <div class="hero-grid">
+    <div class="hero-text">
     <p class="eyebrow">Ordu Üniversitesi · Eğitim Fakültesi</p>
     <h1>Dr. Fatih Şal</h1>
     <p class="lede"><strong>Öğretim Görevlisi</strong>, Ordu Üniversitesi, Eğitim Fakültesi, Eğitim Bilimleri Bölümü, Rehberlik ve Psikolojik Danışmanlık Anabilim Dalı.</p>
@@ -150,6 +157,9 @@
       <a class="btn" href="https://dergipark.org.tr/tr/pub/@fatih_sal" target="_blank" rel="noopener">DergiPark ↗</a>
       <a class="btn" href="https://bidbservis.odu.edu.tr/vys/APersonel.aspx?P=Deneyim&amp;W=fatihsal" target="_blank" rel="noopener">Üniversite profili ↗</a>
     </div>
+    </div>
+    <figure class="portrait"><img src="profil.jpg" alt="Dr. Fatih Şal" width="640" height="800"></figure>
+   </div>
 
     <div class="facts">
       <div><b>Doktora · 2021</b><small>University of Leicester, Sinir Bilimi, Psikoloji ve Davranış</small></div>
