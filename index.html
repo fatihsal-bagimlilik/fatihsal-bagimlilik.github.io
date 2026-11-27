@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dr. Fatih Şal · Psikolojik Danışmanlık &amp; Bağımlılık Araştırmaları</title>
 <meta name="description" content="Dr. Fatih Şal — Ordu Üniversitesi Eğitim Fakültesi, Rehberlik ve Psikolojik Danışmanlık Anabilim Dalı öğretim görevlisi. Bağımlılık, öğrenme ve öz-disiplin üzerine araştırmalar.">
+<link rel="alternate" hreflang="tr" href="https://fatifizme-rgb.github.io/">
+<link rel="alternate" hreflang="en" href="https://fatifizme-rgb.github.io/en/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -34,6 +36,10 @@
   nav ul{list-style:none; display:flex; gap:22px; margin:0; padding:0; overflow-x:auto}
   nav ul a{color:var(--muted); text-decoration:none; font-size:14px; font-weight:500; white-space:nowrap}
   nav ul a:hover{color:var(--accent)}
+  .lang{display:inline-flex; border:1px solid var(--line); border-radius:999px; overflow:hidden; font-size:13px}
+  .lang a, .lang span{padding:3px 10px; text-decoration:none; color:var(--muted); font-weight:600}
+  .lang span{background:var(--accent); color:var(--paper)}
+  .lang a:hover{color:var(--accent)}
 
   /* hero */
   header.hero{padding:88px 0 64px}
@@ -123,7 +129,7 @@
     .talk{grid-template-columns:1fr; gap:4px}
     .contact{padding:28px}
   }
-  @media (max-width:520px){ nav ul li.opt{display:none} }
+  @media (max-width:520px){ nav ul li.opt{display:none} nav ul{overflow:visible} }
 </style>
 </head>
 <body>
@@ -133,11 +139,12 @@
     <a class="mono" href="#">F<span>Ş</span></a>
     <ul>
       <li><a href="#hakkimda">Hakkımda</a></li>
-      <li><a href="#egitim">Eğitim</a></li>
-      <li><a href="#yayinlar">Yayınlar</a></li>
+      <li class="opt"><a href="#egitim">Eğitim</a></li>
+      <li class="opt"><a href="#yayinlar">Yayınlar</a></li>
       <li class="opt"><a href="#dersler">Dersler</a></li>
       <li class="opt"><a href="#etkinlikler">Katkılar</a></li>
       <li><a href="#iletisim">İletişim</a></li>
+      <li><div class="lang"><span>TR</span><a href="en/" hreflang="en" lang="en">EN</a></div></li>
     </ul>
   </div>
 </nav>
