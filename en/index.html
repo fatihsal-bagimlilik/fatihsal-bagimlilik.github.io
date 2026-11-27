@@ -1,1 +1,365 @@
-<!-- placeholder -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr. Fatih Şal · Psychological Counselling &amp; Addiction Research</title>
+<meta name="description" content="Dr. Fatih Şal — Lecturer in Guidance and Psychological Counselling, Faculty of Education, Ordu University. Research on addiction, learning and self-discipline.">
+<link rel="alternate" hreflang="tr" href="https://fatifizme-rgb.github.io/">
+<link rel="alternate" hreflang="en" href="https://fatifizme-rgb.github.io/en/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f2ea; --paper:#fffdf8; --ink:#1f2421; --muted:#5d645f; --line:#e2dccf;
+    --accent:#1d5c55; --accent-soft:#dcebe7; --warm:#b5652b;
+    --serif:"Fraunces", Georgia, serif; --sans:"IBM Plex Sans", system-ui, sans-serif;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{ --bg:#141816; --paper:#1b201e; --ink:#e9e6df; --muted:#a3aaa5; --line:#2e3532;
+      --accent:#7cc4b8; --accent-soft:#213431; --warm:#e09a63; }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth; scroll-padding-top:72px}
+  body{margin:0; background:var(--bg); color:var(--ink); font:16px/1.65 var(--sans); -webkit-font-smoothing:antialiased}
+  a{color:var(--accent); text-decoration-thickness:1px; text-underline-offset:3px}
+  a:hover{color:var(--warm)}
+  .wrap{max-width:980px; margin:0 auto; padding:0 24px}
+
+  /* nav */
+  nav{position:sticky; top:0; z-index:10; background:color-mix(in srgb, var(--bg) 88%, transparent);
+      backdrop-filter:blur(8px); border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex; align-items:center; justify-content:space-between; height:60px; gap:16px}
+  .mono{font-family:var(--serif); font-weight:700; font-size:20px; color:var(--ink); text-decoration:none; letter-spacing:.5px}
+  .mono span{color:var(--accent)}
+  nav ul{list-style:none; display:flex; gap:22px; margin:0; padding:0; overflow-x:auto}
+  nav ul a{color:var(--muted); text-decoration:none; font-size:14px; font-weight:500; white-space:nowrap}
+  nav ul a:hover{color:var(--accent)}
+  .lang{display:inline-flex; border:1px solid var(--line); border-radius:999px; overflow:hidden; font-size:13px}
+  .lang a, .lang span{padding:3px 10px; text-decoration:none; color:var(--muted); font-weight:600}
+  .lang span{background:var(--accent); color:var(--paper)}
+  .lang a:hover{color:var(--accent)}
+
+  /* hero */
+  header.hero{padding:88px 0 64px}
+  .eyebrow{font-size:13px; letter-spacing:.14em; text-transform:uppercase; color:var(--warm); font-weight:600; margin:0 0 14px}
+  h1{font-family:var(--serif); font-weight:600; font-size:clamp(40px,7vw,68px); line-height:1.04; margin:0 0 20px; letter-spacing:-.01em}
+  .lede{font-size:clamp(17px,2.1vw,19px); color:var(--muted); max-width:700px; margin:0 0 16px}
+  .lede + .cta{margin-top:28px}
+  .lede strong{color:var(--ink); font-weight:500}
+  .cta{display:flex; flex-wrap:wrap; gap:12px}
+  .btn{display:inline-flex; align-items:center; gap:8px; padding:11px 18px; border-radius:999px; font-size:15px; font-weight:500; text-decoration:none; border:1px solid var(--line); color:var(--ink); background:var(--paper)}
+  .btn.primary{background:var(--accent); border-color:var(--accent); color:var(--paper)}
+  .btn:hover{border-color:var(--accent); color:var(--accent)}
+  .btn.primary:hover{background:var(--warm); border-color:var(--warm); color:var(--paper)}
+  .hero-grid{display:grid; grid-template-columns:minmax(0,1fr) 300px; gap:56px; align-items:center}
+  .portrait{margin:0; position:relative}
+  .portrait::before{content:""; position:absolute; inset:18px -18px -18px 18px; border-radius:18px; background:var(--accent-soft)}
+  .portrait img{position:relative; display:block; width:100%; height:auto; border-radius:18px; box-shadow:0 12px 32px rgba(0,0,0,.12)}
+  @media (max-width:860px){ .hero-grid{grid-template-columns:1fr; gap:36px} .portrait{order:-1; width:200px} }
+  .facts{display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:14px; overflow:hidden; margin-top:56px}
+  .facts div{background:var(--paper); padding:20px 22px}
+  .facts b{display:block; font-family:var(--serif); font-size:22px; font-weight:600}
+  .facts small{color:var(--muted); font-size:14px}
+
+  /* sections */
+  section{padding:64px 0; border-top:1px solid var(--line)}
+  .sec-head{display:grid; grid-template-columns:200px 1fr; gap:32px}
+  h2{font-family:var(--serif); font-weight:600; font-size:28px; margin:0; line-height:1.2}
+  h2 small{display:block; font-family:var(--sans); font-size:13px; color:var(--muted); font-weight:400; margin-top:6px; letter-spacing:.02em}
+  h3{font-size:17px; font-weight:600; margin:0 0 4px}
+  p{margin:0 0 14px}
+
+  .interests{display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr)); gap:14px; margin-top:22px}
+  .card{background:var(--paper); border:1px solid var(--line); border-radius:12px; padding:18px 20px}
+  .card .ic{font-size:13px; font-weight:600; color:var(--accent); letter-spacing:.06em; text-transform:uppercase; margin-bottom:6px}
+  .card p{font-size:15px; color:var(--muted); margin:0}
+
+  /* timeline */
+  .tl{list-style:none; margin:0; padding:0; position:relative}
+  .tl li{position:relative; padding:0 0 28px 28px; border-left:2px solid var(--line)}
+  .tl li:last-child{padding-bottom:0}
+  .tl li::before{content:""; position:absolute; left:-7px; top:6px; width:12px; height:12px; border-radius:50%; background:var(--paper); border:2px solid var(--accent)}
+  .tl .when{font-size:13px; color:var(--warm); font-weight:600; letter-spacing:.04em}
+  .tl .where{color:var(--muted); font-size:15px}
+  .tl .thesis{font-size:15px; margin-top:6px; padding:10px 14px; background:var(--accent-soft); border-radius:8px}
+  .tl .thesis em{font-style:normal; color:var(--muted); font-size:13px; display:block}
+
+  /* publications */
+  .pub-group{margin-bottom:34px}
+  .pub-group:last-child{margin-bottom:0}
+  .pub-group > h3{font-size:13px; text-transform:uppercase; letter-spacing:.1em; color:var(--muted); font-weight:600; margin-bottom:12px}
+  .pub{padding:14px 0; border-bottom:1px dashed var(--line); display:grid; grid-template-columns:56px 1fr; gap:14px}
+  .pub:last-child{border-bottom:0}
+  .pub .yr{font-family:var(--serif); font-weight:600; color:var(--accent); font-size:18px}
+  .pub .ttl{font-weight:500}
+  .pub .meta{font-size:14.5px; color:var(--muted)}
+  .pub .me{color:var(--ink); font-weight:600}
+  .tag{display:inline-block; font-size:12px; padding:2px 9px; border-radius:999px; background:var(--accent-soft); color:var(--accent); font-weight:500; margin-left:6px; vertical-align:2px}
+
+  /* courses */
+  .course-groups{display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px}
+  .course-groups ul{margin:8px 0 0; padding-left:18px; font-size:15px; color:var(--muted)}
+  .course-groups li{margin-bottom:3px}
+  .course-groups li b{color:var(--ink); font-weight:500}
+  .note{font-size:14px; color:var(--muted); margin-top:18px}
+
+  /* outreach */
+  .talk{display:grid; grid-template-columns:120px 1fr; gap:20px; padding:18px 0; border-bottom:1px dashed var(--line)}
+  .talk:last-child{border-bottom:0}
+  .talk .d{font-size:14px; color:var(--warm); font-weight:600}
+  .talk p{font-size:15px; color:var(--muted); margin:4px 0 0}
+
+  .awards{display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px}
+
+  /* contact */
+  .contact{background:var(--accent); color:var(--paper); border-radius:18px; padding:40px; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:24px}
+  .contact h2{color:var(--paper)}
+  .contact p{color:color-mix(in srgb, var(--paper) 80%, transparent); margin:8px 0 0}
+  .contact .btn{background:var(--paper); color:var(--accent); border-color:var(--paper)}
+  .contact .btn:hover{background:var(--warm); border-color:var(--warm); color:var(--paper)}
+  footer{padding:36px 0 48px; font-size:13px; color:var(--muted); text-align:center}
+
+  @media (max-width:760px){
+    .sec-head{grid-template-columns:1fr; gap:18px}
+    nav ul{gap:16px}
+    header.hero{padding:56px 0 44px}
+    .pub{grid-template-columns:1fr; gap:2px}
+    .talk{grid-template-columns:1fr; gap:4px}
+    .contact{padding:28px}
+  }
+  @media (max-width:520px){ nav ul li.opt{display:none} nav ul{overflow:visible} }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="mono" href="#">F<span>Ş</span></a>
+    <ul>
+      <li><a href="#hakkimda">About</a></li>
+      <li class="opt"><a href="#egitim">Education</a></li>
+      <li class="opt"><a href="#yayinlar">Publications</a></li>
+      <li class="opt"><a href="#dersler">Teaching</a></li>
+      <li class="opt"><a href="#etkinlikler">Service</a></li>
+      <li><a href="#iletisim">Contact</a></li>
+      <li><div class="lang"><a href="../" hreflang="tr" lang="tr">TR</a><span>EN</span></div></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+   <div class="hero-grid">
+    <div class="hero-text">
+    <p class="eyebrow">Ordu University · Faculty of Education</p>
+    <h1>Dr. Fatih Şal</h1>
+    <p class="lede"><strong>Lecturer</strong>, Division of Guidance and Psychological Counselling, Department of Educational Sciences, Faculty of Education, Ordu University.</p>
+    <p class="lede">I work on addiction, learning and self-discipline. In particular, I study tolerance and withdrawal in addiction using associative learning models. My current research examines the causes and cognitive consequences of problematic social media use as a behavioural addiction. I welcome <a href="#iletisim">research collaborations</a>.</p>
+    <div class="cta">
+      <a class="btn primary" href="mailto:fatifizme@gmail.com">Send an email</a>
+      <a class="btn" href="../cv.pdf">CV (PDF, Turkish)</a>
+      <a class="btn" href="https://orcid.org/0000-0001-6132-7582" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 256 256" aria-hidden="true"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><path fill="#fff" d="M86 186H70V79h16zm22-107h43c41 0 59 29 59 54 0 27-21 54-59 54h-43zm16 93h26c37 0 45-28 45-39 0-18-11-39-45-39h-26zM88 56a10 10 0 1 1-20 0 10 10 0 0 1 20 0"/></svg> ORCID</a>
+      <a class="btn" href="https://dergipark.org.tr/en/pub/@fatih_sal" target="_blank" rel="noopener">DergiPark ↗</a>
+      <a class="btn" href="https://bidbservis.odu.edu.tr/vys/APersonel.aspx?P=Deneyim&amp;W=fatihsal" target="_blank" rel="noopener">University profile ↗</a>
+    </div>
+    </div>
+    <figure class="portrait"><img src="../profil.jpg" alt="Dr. Fatih Şal" width="640" height="800"></figure>
+   </div>
+
+    <div class="facts">
+      <div><b>PhD · 2021</b><small>University of Leicester, Neuroscience, Psychology &amp; Behaviour</small></div>
+      <div><b>2021 – present</b><small>Ordu University, Guidance &amp; Psychological Counselling</small></div>
+      <div><b>4 articles</b><small>2 international, 2 national peer-reviewed journals</small></div>
+    </div>
+  </div>
+</header>
+
+<section id="hakkimda">
+  <div class="wrap sec-head">
+    <h2>About</h2>
+    <div>
+      <p>I completed my undergraduate degree in Guidance and Psychological Counselling at Ondokuz Mayıs University. In 2012 I received a Turkish Ministry of National Education (YLSY) scholarship for graduate study in the UK, where I completed an MSc in Research Methods in Psychology and a PhD in Neuroscience, Psychology and Behaviour at the University of Leicester.</p>
+      <p>My doctoral research examined chronic tolerance and withdrawal from nicotine using the planarian (<em>Schmidtea mediterranea</em>) model. Since 2021 I have taught counselling practice, addiction, digital risks and psychological assessment at Ordu University, and I run seminars in schools and the community on family bonds, emotion regulation and addiction prevention.</p>
+
+      <div class="interests">
+        <div class="card"><div class="ic">Addiction</div><p>Nicotine tolerance and withdrawal, internet and social media addiction, prevention.</p></div>
+        <div class="card"><div class="ic">Learning &amp; Behaviour</div><p>Associative learning, conditioned compensatory responses, animal models.</p></div>
+        <div class="card"><div class="ic">Self-discipline</div><p>Academic self-discipline in university students; scale development and adaptation.</p></div>
+        <div class="card"><div class="ic">Family &amp; Emotion</div><p>Family triangulation, experiential avoidance, parent–child communication and emotion regulation.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="egitim">
+  <div class="wrap sec-head">
+    <h2>Education &amp; Positions</h2>
+    <ul class="tl">
+      <li>
+        <div class="when">2021 – PRESENT</div>
+        <h3>Lecturer</h3>
+        <div class="where">Ordu University, Faculty of Education, Guidance and Psychological Counselling</div>
+      </li>
+      <li>
+        <div class="when">2017 – 2021</div>
+        <h3>PhD, Neuroscience, Psychology and Behaviour</h3>
+        <div class="where">University of Leicester, UK</div>
+        <div class="thesis"><em>Thesis</em>Nicotine chronic tolerance development and withdrawal in Planaria<br><em>Supervisors: Dr. Jose Prados &amp; Dr. Gonzalo Urcelay · <a href="https://figshare.le.ac.uk/articles/thesis/Nicotine_chronic_tolerance_development_and_withdrawal_in_Planaria/16810171" target="_blank" rel="noopener">Read the thesis ↗</a></em></div>
+      </li>
+      <li>
+        <div class="when">2015 – 2016</div>
+        <h3>MSc, Research Methods in Psychology</h3>
+        <div class="where">University of Leicester, UK</div>
+        <div class="thesis"><em>Thesis</em>Enhancing attentional preparation in depression disorders using entrainment paradigm</div>
+      </li>
+      <li>
+        <div class="when">2008 – 2012</div>
+        <h3>BA, Guidance and Psychological Counselling</h3>
+        <div class="where">Ondokuz Mayıs University, Faculty of Education</div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section id="yayinlar">
+  <div class="wrap sec-head">
+    <h2>Publications<small>Articles, conference papers, book chapters<br><a href="https://orcid.org/0000-0001-6132-7582" target="_blank" rel="noopener">Full list: ORCID ↗</a></small></h2>
+    <div>
+      <div class="pub-group">
+        <h3>International peer-reviewed journals</h3>
+        <div class="pub"><div class="yr">2023</div><div>
+          <div class="ttl">Triangling in Family of Origin, Internet Addiction, and Social Media Addiction: What Is the Role of Experiential Avoidance in the Relationship?</div>
+          <div class="meta">Kurşuncu, M. A., Baştemur, Ş., <span class="me">Şal, F.</span>, &amp; Griffiths, M. D. · <i>International Journal of Mental Health and Addiction</i> · <a href="https://doi.org/10.1007/s11469-023-01221-9" target="_blank" rel="noopener">DOI</a> · <a href="https://irep.ntu.ac.uk/id/eprint/50604" target="_blank" rel="noopener">Open access</a></div>
+        </div></div>
+        <div class="pub"><div class="yr">2021</div><div>
+          <div class="ttl">Nicotine chronic tolerance development and withdrawal in the planaria (<i>Schmidtea mediterranea</i>)</div>
+          <div class="meta"><span class="me">Şal, F.</span>, Prados, J., &amp; Urcelay, G. P. · <i>Pharmacology Biochemistry and Behavior</i> · <a href="https://doi.org/10.1016/j.pbb.2020.173075" target="_blank" rel="noopener">DOI</a> · <a href="https://figshare.le.ac.uk/articles/journal_contribution/Nicotine_chronic_tolerance_development_and_withdrawal_in_the_planaria_Schmidtea_mediterranea_/13318643" target="_blank" rel="noopener">Open access</a></div>
+        </div></div>
+      </div>
+
+      <div class="pub-group">
+        <h3>National peer-reviewed journals</h3>
+        <div class="pub"><div class="yr">2023</div><div>
+          <div class="ttl">Adaptation of the Academic Self-Discipline Scale to Turkish <span class="tag">in Turkish</span></div>
+          <div class="meta">Erduran Tekin, Ö., &amp; <span class="me">Şal, F.</span> · <i>Cumhuriyet International Journal of Education</i>, 7(3), 942–953 · <a href="https://doi.org/10.30703/cije.1262071" target="_blank" rel="noopener">DOI</a></div>
+        </div></div>
+        <div class="pub"><div class="yr">2022</div><div>
+          <div class="ttl">Development of an Academic Self-discipline Questionnaire for University Students</div>
+          <div class="meta"><span class="me">Şal, F.</span> · <i>Pedagogical Perspective</i>, 1, 76–88 · <a href="https://doi.org/10.29329/pedper.2022.493.1" target="_blank" rel="noopener">DOI</a></div>
+        </div></div>
+      </div>
+
+      <div class="pub-group">
+        <h3>Book chapter</h3>
+        <div class="pub"><div class="yr">2023</div><div>
+          <div class="ttl">The Structure of the Nervous System <span class="tag">Translation</span></div>
+          <div class="meta">Saylık, R., &amp; <span class="me">Şal, F.</span> · <i>Davranış Fizyolojisi</i> [Physiology of Behaviour] (Eds. F. Tanhan &amp; H. İ. Özkök), 13th ed., Palme Publishing · ISBN 978-605-73779-4-4</div>
+        </div></div>
+      </div>
+
+      <div class="pub-group">
+        <h3>Conference papers (oral presentations)</h3>
+        <div class="pub"><div class="yr">2021</div><div>
+          <div class="ttl">Chronic effect of nicotine in planaria: Tolerance and conditioned compensatory responses</div>
+          <div class="meta">Urcelay, G., &amp; Prados, J. · <i>Associative Learning Symposium 2021</i></div>
+        </div></div>
+        <div class="pub"><div class="yr">2021</div><div>
+          <div class="ttl">Triangling and Experiential Avoidance: Can Internet and Social Media Addiction Clarify the Relationship?</div>
+          <div class="meta">Kurşuncu, M. A., Baştemur, Ş., &amp; <span class="me">Şal, F.</span> · <i>22nd International Congress of Psychological Counselling and Guidance</i> (presented in Turkish and English)</div>
+        </div></div>
+        <div class="pub"><div class="yr">2019</div><div>
+          <div class="ttl">Nicotine-induced Tolerance Development in Planaria</div>
+          <div class="meta">Urcelay, G., &amp; Prados, J. · <i>Associative Learning Symposium 2019</i></div>
+        </div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="dersler">
+  <div class="wrap sec-head">
+    <h2>Teaching<small>Undergraduate · since 2021</small></h2>
+    <div>
+      <div class="course-groups">
+        <div class="card"><div class="ic">Counselling Practice</div><ul>
+          <li><b>Individual Counselling Practicum I–II</b></li>
+          <li>Guidance and Counselling Practice in Schools I–II</li>
+          <li>Guidance in Schools</li>
+          <li>Career Counselling</li>
+          <li>Vocational Guidance Practice</li>
+          <li>Seminar in Guidance and Counselling</li>
+          <li>Institutional Experience</li>
+        </ul></div>
+        <div class="card"><div class="ic">Addiction &amp; Mental Health</div><ul>
+          <li><b>Addiction and Its Prevention</b></li>
+          <li><b>Digital Risks and Psychology</b></li>
+          <li>Addiction Education in the Family</li>
+          <li>Mental Health in Schools</li>
+          <li>Life Stages and Adjustment Problems</li>
+          <li>Social Skills Training</li>
+          <li>Adjustment to University Life</li>
+        </ul></div>
+        <div class="card"><div class="ic">Foundations of Psychology</div><ul>
+          <li>Introduction to Psychology</li>
+          <li>Psychology of Learning</li>
+          <li>Physiological Psychology</li>
+          <li>Introduction to Philosophy</li>
+          <li>Adult Education and Lifelong Learning</li>
+          <li>Community Service Practice</li>
+        </ul></div>
+        <div class="card"><div class="ic">Assessment &amp; Research</div><ul>
+          <li><b>Psychological Testing and Assessment</b></li>
+          <li>Non-Test Appraisal Techniques</li>
+          <li>Basic Statistics</li>
+          <li>Research Methods in Education</li>
+          <li>Literature Review and Report Writing</li>
+        </ul></div>
+      </div>
+      <p class="note">Courses in bold are taught in 2025–2026. All courses are taught in Turkish.</p>
+    </div>
+  </div>
+</section>
+
+<section id="etkinlikler">
+  <div class="wrap sec-head">
+    <h2>Service<small>Seminars, editorial work, reviewing, awards</small></h2>
+    <div>
+      <div class="talk">
+        <div class="d">11 May 2026</div>
+        <div><h3>Family Bonds and Emotion Regulation in Education</h3>
+        <p>Ordu Metropolitan Municipality · Ordu Anatolian İmam Hatip High School. Seminar for parents, students and teachers on the role of family bonds in emotional development, secure attachment and emotion regulation.</p></div>
+      </div>
+      <div class="talk">
+        <div class="d">27 April 2026</div>
+        <div><h3>Family Bonds and Emotion Regulation</h3>
+        <p>Gazi Primary/Secondary School Parent Academy · Perşembe Public Education Centre. Family communication, helping children express emotions healthily, and the guiding role of parents.</p></div>
+      </div>
+
+      <div class="awards" style="margin-top:28px">
+        <div class="card"><div class="ic">Scholarship · 2012</div><p><b style="color:var(--ink)">YLSY academic training scholarship</b><br>Turkish Ministry of National Education programme for graduate study abroad.</p></div>
+        <div class="card"><div class="ic">Editorial</div><p><b style="color:var(--ink)">Section editor</b><br>Ordu University Journal of Social Science Research (ODÜSOBİAD)</p></div>
+        <div class="card"><div class="ic">Reviewing</div><p><b style="color:var(--ink)">Journal reviewer</b><br>Anadolu University Journal of Education Faculty, ODÜSOBİAD, Participatory Educational Research</p></div>
+        <div class="card"><div class="ic">Certificate · 2025</div><p><b style="color:var(--ink)">Peer-review training for scientific work</b><br>Yeşilay Journal of Addiction, İstanbul.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="iletisim">
+  <div class="wrap">
+    <div class="contact">
+      <div>
+        <h2>Contact</h2>
+        <p>Ordu University, Cumhuriyet Campus, Cumhuriyet Mah., Merkez / Ordu, Türkiye</p>
+      </div>
+      <div class="cta"><a class="btn" href="mailto:fatifizme@gmail.com">fatifizme@gmail.com</a><a class="btn" href="https://orcid.org/0000-0001-6132-7582" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 256 256" aria-hidden="true"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><path fill="#fff" d="M86 186H70V79h16zm22-107h43c41 0 59 29 59 54 0 27-21 54-59 54h-43zm16 93h26c37 0 45-28 45-39 0-18-11-39-45-39h-26zM88 56a10 10 0 1 1-20 0 10 10 0 0 1 20 0"/></svg> 0000-0001-6132-7582</a></div>
+    </div>
+  </div>
+</section>
+
+<footer>© <span id="y"></span> Fatih Şal · Published with GitHub Pages</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
