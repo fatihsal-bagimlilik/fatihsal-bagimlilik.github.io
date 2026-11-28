@@ -71,9 +71,12 @@
   .portrait img{position:relative; display:block; width:100%; height:auto; border-radius:18px; box-shadow:0 12px 32px rgba(0,0,0,.12)}
   @media (max-width:860px){ .hero-grid{grid-template-columns:1fr; gap:36px} .portrait{order:-1; width:200px} }
   .profiles{font-size:14px; color:var(--muted); margin:16px 0 0}
-  .feature .wrap > .feat-box{background:var(--paper); border:1px solid var(--line); border-radius:18px; padding:clamp(24px,4vw,44px)}
+  .feature{--accent:#6b5a8e; --accent-soft:#e9e2f3; --plum-bg:#f6f2fa; --plum-line:#ddd2ea}
+  @media (prefers-color-scheme:dark){ .feature{--accent:#bba9e0; --accent-soft:#332b42; --plum-bg:#221e2b; --plum-line:#3a3248} }
+  .feature .eyebrow{color:var(--accent)}
+  .feature .wrap > .feat-box{background:var(--plum-bg); border:1px solid var(--plum-line); border-radius:18px; padding:clamp(24px,4vw,44px)}
   .feat-grid{display:grid; grid-template-columns:minmax(0,1fr) 320px; gap:44px; align-items:start}
-  .feat-title{font-size:clamp(30px,4.4vw,42px); line-height:1.08; margin:0 0 14px}
+  .feat-title{font-size:clamp(30px,4.4vw,42px); line-height:1.08; margin:0 0 14px; color:var(--accent)}
   .feat-lede{font-size:18px; color:var(--muted); max-width:620px}
   .feature .muted{color:var(--muted); opacity:.8}
   .dims{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; margin:22px 0 26px}
@@ -81,8 +84,8 @@
   .dims b{display:block; font-family:var(--serif); font-size:19px; font-weight:600; color:var(--accent)}
   .dims span{font-size:14px; color:var(--muted)}
   .feat-note{font-size:14px; margin-top:16px; color:var(--muted)}
-  .stats{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1px; margin:0; background:var(--line); border:1px solid var(--line); border-radius:14px; overflow:hidden}
-  .stats div{background:var(--bg); padding:18px 18px 16px}
+  .stats{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1px; margin:0; background:var(--plum-line); border:1px solid var(--plum-line); border-radius:14px; overflow:hidden}
+  .stats div{background:var(--paper); padding:18px 18px 16px}
   .stats .wide{grid-column:1/-1; background:var(--accent-soft)}
   .stats dt{font-family:var(--serif); font-size:30px; font-weight:600; line-height:1.1; color:var(--accent)}
   .stats dd{margin:4px 0 0; font-size:13.5px; color:var(--muted)}
