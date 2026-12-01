@@ -222,6 +222,7 @@
       <div><b>PhD · 2021</b><small>University of Leicester, Neuroscience, Psychology &amp; Behaviour</small></div>
       <div><b>2021 – present</b><small>Ordu University, Guidance &amp; Psychological Counselling</small></div>
       <div><b>4 articles · 53 citations</b><small>Google Scholar, November 2026</small></div>
+      <div><b><span id="views">…</span> views</b><small>total visits to this site</small></div>
     </div>
   </div>
 </header>
@@ -453,7 +454,19 @@
   </div>
 </section>
 
-<footer>© <span id="y"></span> Fatih Şal · Published with GitHub Pages</footer>
+<footer><span class="vfoot"><span id="views2">…</span> views</span> · © <span id="y"></span> Fatih Şal · Published with GitHub Pages</footer>
 <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+<script>
+{
+  const NS='fatihsal-bagimlilik', KEY='views', LOC='en-GB';
+  const show=n=>{const t=Number(n).toLocaleString(LOC);for(const id of ['views','views2']){const el=document.getElementById(id);if(el)el.textContent=t}};
+  const fail=()=>{for(const id of ['views','views2']){const el=document.getElementById(id);if(el)el.textContent='—'}};
+  let counted=false; try{counted=sessionStorage.getItem('fs_counted')==='1'}catch(e){}
+  fetch('https://abacus.jasoncameron.dev/'+(counted?'get':'hit')+'/'+NS+'/'+KEY)
+    .then(r=>r.ok?r.json():Promise.reject())
+    .then(d=>{show(d.value); try{sessionStorage.setItem('fs_counted','1')}catch(e){}})
+    .catch(fail);
+}
+</script>
 </body>
 </html>
