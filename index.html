@@ -91,6 +91,11 @@
   .stats dd{margin:4px 0 0; font-size:13.5px; color:var(--muted)}
   @media (max-width:860px){ .feat-grid{grid-template-columns:1fr; gap:32px} }
   @media (max-width:520px){ .dims{grid-template-columns:1fr} }
+  .visits{display:inline-flex; align-items:center; gap:12px; background:var(--paper); border:1px solid var(--line); border-radius:999px; padding:8px 8px 8px 18px; margin:0 0 18px}
+  .visits .vlabel{font-size:14px; color:var(--muted)}
+  .visits .vn{font-family:var(--serif); font-size:18px; font-weight:600; color:var(--paper); background:var(--accent); border-radius:999px; padding:3px 14px; min-width:44px; text-align:center}
+  footer{display:flex; flex-direction:column; align-items:center}
+  footer .copy{margin:0}
   .facts{display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:14px; overflow:hidden; margin-top:56px}
   .facts div{background:var(--paper); padding:20px 22px}
   .facts b{display:block; font-family:var(--serif); font-size:22px; font-weight:600}
@@ -222,7 +227,6 @@
       <div><b>Doktora · 2021</b><small>University of Leicester, Sinir Bilimi, Psikoloji ve Davranış</small></div>
       <div><b>2021 – bugün</b><small>Ordu Üniversitesi, RPD Anabilim Dalı</small></div>
       <div><b>4 makale · 53 atıf</b><small>Google Akademik, Kasım 2026</small></div>
-      <div><b><span id="views">…</span> görüntülenme</b><small>sitenin toplam ziyaret sayısı</small></div>
     </div>
   </div>
 </header>
@@ -454,7 +458,7 @@
   </div>
 </section>
 
-<footer><span class="vfoot"><span id="views2">…</span> görüntülenme</span> · © <span id="y"></span> Fatih Şal · GitHub Pages ile yayınlanmıştır</footer>
+<footer><div class="visits"><span class="vlabel">Site ziyaretçi sayısı</span><span class="vn" id="views">…</span></div><p class="copy">© <span id="y"></span> Fatih Şal · GitHub Pages ile yayınlanmıştır</p></footer>
 <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
 <script>
 {
